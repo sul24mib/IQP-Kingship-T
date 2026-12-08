@@ -34,7 +34,7 @@ To host the site on your own server, copy the whole folder (including `explorer.
 - [index.html](index.html) contains the original narrative, Leaflet map and searchable spreadsheet. The connections panel opens from the page header and the family chapter.
 - [explorer.html](explorer.html) is the optional relationship explorer. It opens from inside the map; embed the main map, not this page.
 - [js/](js/) contains the [in-story panel](js/story-explorer.js), explorer controls and both chart implementations. [styles/](styles/) contains its stylesheet.
-- [data/explorer-data.js](data/explorer-data.js) contains the 26 sourced connections among the 13 people in the family view.
+- [data/explorer-data.js](data/explorer-data.js) contains the 27 sourced connections among the 14 people in the family view.
 - [images/](images/) contains the original images and the animated demo. The stone photographs are credited to Historic New England in the story.
 
 ## Preview and update
